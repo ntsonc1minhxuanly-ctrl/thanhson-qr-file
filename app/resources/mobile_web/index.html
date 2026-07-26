@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Thanh Sơn QR File</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">🚀 Thanh Sơn QR File</div>
+        <div class="status-bar">
+            <span class="status-indicator active"></span>
+            <span id="connection-status">Đã kết nối an toàn</span>
+            <button id="btn-disconnect" class="btn-small danger">Ngắt kết nối</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="upload-tab">Gửi đến máy tính</button>
+            <button class="tab-btn" data-tab="download-tab">Nhận từ máy tính</button>
+        </div>
+
+        <div id="upload-tab" class="tab-content active">
+            <div class="upload-zone">
+                <input type="file" id="file-input" multiple hidden>
+                <div class="upload-buttons">
+                    <button id="btn-select-file" class="btn primary">Chọn File</button>
+                    <button id="btn-camera" class="btn secondary">Chụp ảnh</button>
+                </div>
+                <p class="help-text">Hoặc chọn nhiều file cùng lúc để gửi</p>
+            </div>
+
+            <div class="selected-files">
+                <h3>Danh sách đã chọn (<span id="file-count">0</span>)</h3>
+                <ul id="file-list">
+                    <li class="empty-state">Chưa chọn file nào</li>
+                </ul>
+                <div class="actions hidden" id="upload-actions">
+                    <button id="btn-start-upload" class="btn success w-100">Bắt đầu gửi</button>
+                    <button id="btn-cancel-upload" class="btn danger w-100 mt-2">Hủy bỏ</button>
+                </div>
+            </div>
+            
+            <div id="progress-container" class="hidden mt-4">
+                <div class="progress-info">
+                    <span id="progress-text">0%</span>
+                    <span id="speed-text">0 MB/s</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div id="progress-bar" class="progress-bar-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="download-tab" class="tab-content">
+            <div class="shared-files">
+                <h3>File máy tính đang chia sẻ</h3>
+                <ul id="shared-list">
+                    <li class="empty-state">Không có file nào đang chia sẻ</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <div id="toast" class="toast">Thành công!</div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

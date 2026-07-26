@@ -1,0 +1,35 @@
+============================================================
+HƯỚNG DẪN SỬ DỤNG - THANH SƠN QR FILE (BẢN PORTABLE)
+============================================================
+
+Thanh Sơn QR File là phần mềm truyền tải file tốc độ cao qua mạng LAN nội bộ hoàn toàn miễn phí. Ứng dụng hoạt động thông qua cơ chế mã QR - nghĩa là bạn không cần cắm cáp, không cần bật Bluetooth và điện thoại của bạn KHÔNG CẦN CÀI ĐẶT BẤT KỲ ỨNG DỤNG NÀO!
+
+YÊU CẦU DUY NHẤT:
+- Máy tính và Điện thoại phải bắt chung mạng Wi-Fi (hoặc chung mạng LAN).
+
+------------------------------------------------------------
+PHẦN 1: GỬI FILE TỪ ĐIỆN THOẠI LÊN MÁY TÍNH
+------------------------------------------------------------
+Bước 1: Trên máy tính, nhấp đúp để mở file "Thanh Sơn QR File.exe".
+Bước 2: Ở giao diện chính (Trang chủ), bấm nút "Bắt đầu Server". Trên màn hình sẽ xuất hiện một mã QR Code lớn.
+Bước 3: Mở ứng dụng Camera (hoặc Zalo) trên Điện thoại, đưa máy quét vào mã QR trên màn hình máy tính và bấm vào đường link hiện ra.
+Bước 4: Trình duyệt web trên điện thoại sẽ tự mở. Bạn nhấn nút "Chọn File hoặc Ảnh", chọn file cần gửi, sau đó nhấn nút "Gửi File".
+Bước 5: File sẽ được gửi tốc độ siêu cao qua Wi-Fi và nằm gọn trong máy tính của bạn. Bạn có thể mở thư mục nhận file nhanh chóng trong phần "Cài đặt".
+
+------------------------------------------------------------
+PHẦN 2: CHIA SẺ FILE TỪ MÁY TÍNH SANG ĐIỆN THOẠI
+------------------------------------------------------------
+Bước 1: Vẫn đang mở ứng dụng, bấm vào mục "Truyền file" ở menu bên trái.
+Bước 2: Bấm nút "Chọn File Chia Sẻ" và chọn một hoặc nhiều bộ phim, tài liệu, file nhạc,... mà bạn muốn chuyển qua điện thoại.
+Bước 3: Trên điện thoại (vẫn đang mở link từ lúc quét mã), bạn chuyển qua tab "Nhận từ máy tính" (ở dưới cùng màn hình).
+Bước 4: Bạn sẽ thấy danh sách các file bạn vừa chọn ở máy tính. Bấm "Tải xuống" để lưu file thẳng vào điện thoại.
+
+------------------------------------------------------------
+TÍNH NĂNG KHÁC (Bên menu trái):
+------------------------------------------------------------
+- LỊCH SỬ: Xem lại danh sách, dung lượng và thời gian các file đã được truyền.
+- CÀI ĐẶT: Thay đổi thư mục lưu file nhận được sang ổ D, E tùy ý.
+- TẠO LẠI QR: Nếu mã QR cũ hết hạn sau 1 tiếng (tính năng bảo mật chống xâm nhập trái phép), bạn có thể bấm nút này để tạo mã mới bảo mật hơn.
+
+***LƯU Ý BẢO MẬT: Phần mềm KHÔNG lưu trữ file của bạn lên đám mây hay internet. Mọi file chỉ truyền trực tiếp từ túi của bạn vào máy tính của bạn qua cục phát Wi-Fi trong nhà!
+============================================================
